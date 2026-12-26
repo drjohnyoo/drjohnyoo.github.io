@@ -56,3 +56,8 @@ main.sub{padding-top:clamp(40px,8vh,84px)}main.sub h1{font-size:clamp(2rem,4vw,2
 .tile img{transition:opacity .18s}.tile:hover img,.tile:active img{opacity:.88}.tile:hover b::after,.tile:focus-visible b::after{transform:translateX(4px)}.tile:hover b,.tile:focus-visible b{text-decoration:none}
 @media(max-width:600px){.tile b{gap:6px;font-size:1.0625rem}.tile:first-child b{font-size:1.1875rem}.tile b::after{width:18px;height:18px}}
 @media(prefers-reduced-motion:reduce){.tile img,.tile b::after{transition:none}}
+
+/* two Shorts side by side; a playing one gets the full width on phones */
+.shorts{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.shorts figure{margin:0}.shorts img{width:100%;aspect-ratio:4/5;object-fit:cover}.shorts iframe{aspect-ratio:9/16}.after2{margin-top:clamp(32px,4vw,44px)!important}
+@media(max-width:600px){.shorts{gap:20px 10px}.shorts figure:has(iframe){grid-column:1/-1}}
+@media(max-width:600px){.shorts .player::after{left:10px;bottom:10px;width:42px;height:42px;background-size:22px}}
