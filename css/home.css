@@ -67,8 +67,7 @@ main.sub{padding-top:clamp(40px,8vh,84px)}main.sub h1{font-size:clamp(2rem,4vw,2
 .shorts .player::after{top:86%}
 @media(max-width:600px){.shorts figure:has(iframe){order:-1}}
 
-.pairs{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.5rem;margin-bottom:1.5rem}
-.pairs img{width:100%;height:auto}
-@media(max-width:600px){.pairs{grid-template-columns:1fr 1fr;gap:.75rem}}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start;margin-top:1.5rem;margin-bottom:1.5rem}.pairs div{display:flex;gap:1rem;align-items:flex-start}.pairs img{display:block;min-width:0;width:0;height:auto}.pairs>div:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - .5rem);margin:auto}
+@media(max-width:600px){.pairs{grid-template-columns:1fr;gap:.75rem}.pairs div{gap:.75rem}.pairs>div:last-child:nth-child(odd){width:auto;margin:0}}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:2rem auto;padding:1.25rem 0;border-top:1px solid #d9d9dd;border-bottom:1px solid #d9d9dd}.nums dt{font-size:1.75rem;line-height:1.2;color:#3b2438}.nums dd{margin:.25rem 0 0;font-size:1rem;line-height:1.4}
 @media(max-width:600px){.nums{grid-template-columns:1fr;gap:.9rem}.nums div{display:grid;grid-template-columns:9rem 1fr;gap:.75rem;align-items:baseline}.nums dt{font-size:1.4rem}.nums dd{margin:0}}
